@@ -17,4 +17,5 @@ Implement visual multiple object tracking on videos using Detection model and Hu
     - Visualize each people’s trajectory
 
 ## Results
-
+- **Easy**
+https://github.com/user-attachments/assets/9c2f6cc3-7b0e-40f9-a935-ffe9e19d8c5e
